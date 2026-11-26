@@ -1,0 +1,8 @@
+2026-11-26 17:02:53,884 | INFO | __main__ | Inicio de etapa: ingestion
+2026-11-26 17:02:53,886 | INFO | flows.00_ingestion | Leyendo fuente: https://paste.c-net.org/MarvelJinxed
+2026-11-26 17:02:56,029 | INFO | flows.00_ingestion | Bronze listo: 891 etiquetados, 418 sin etiqueta
+2026-11-26 17:02:56,030 | INFO | __main__ | Fin de etapa: ingestion
+2026-11-26 17:04:10,992 | INFO | __main__ | Inicio de etapa: ingestion
+2026-11-26 17:04:10,993 | INFO | flows.00_ingestion | Leyendo fuente: https://paste.c-net.org/MarvelJinxed
+2026-11-26 17:04:12,603 | INFO | flows.00_ingestion | Bronze listo: 891 etiquetados, 418 sin etiqueta
+2026-11-26 17:04:12,606 | INFO | __main__ | Fin de etapa: ingestion
