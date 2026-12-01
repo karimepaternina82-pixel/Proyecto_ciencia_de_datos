@@ -95,3 +95,4 @@ pyrightconfig.json
 data/*
 models/*
 reports/*
+*.log
